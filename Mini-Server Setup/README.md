@@ -1,2 +1,2 @@
 # Home server setup
-<img width="840" height="286" alt="fetch" src="https://github.com/user-attachments/assets/8e19c484-4b37-4581-a2c1-686c3e97ae0a" />
+<img width="840" height="286" alt="fetch_pingpong" src="https://github.com/user-attachments/assets/646073fa-688a-457e-915e-cb3504afa8f6" />

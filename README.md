@@ -9,3 +9,4 @@ This repo documents a collection of machines I’ve solved, with notes on what I
 
 ## Write-ups
 - [HackTheBox](HackTheBox/)
+- - [Mini-Server Setup](Mini-Server%20Setup/)

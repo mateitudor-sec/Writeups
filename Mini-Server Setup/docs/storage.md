@@ -21,7 +21,7 @@ The server uses two mounted disk filesystems:
 
 The root filesystem stores the operating system, applications, and server data. The EFI partition is used for booting.
 
-## Data Directories
+
 ## Data Directories
 
 My data is stored using two different methods:

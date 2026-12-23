@@ -1,6 +1,8 @@
 # 🏠Home server setup
 <img width="840" height="286" alt="fetch_pingpong" src="https://github.com/user-attachments/assets/646073fa-688a-457e-915e-cb3504afa8f6" />
 
+
+
 Hello! Here is the documentation of my current home server setup.
 This will contain **Pc specs, Storage, Networking, Services, Security and Backup Methods**
 <img width="1815" height="867" alt="image" src="https://github.com/user-attachments/assets/44a3666f-e0a3-4fd6-9949-4fa229e98f97" />

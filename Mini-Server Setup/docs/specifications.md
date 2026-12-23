@@ -21,5 +21,3 @@
 - **Remote Access:** Tailscale
 - **Reverse Proxy:** Caddy
   
-## Purpose
-I bought this refurbished mini server because my 1 year free google photos trial that I got after buying the google pixel 9 pro xl has expired. And I had nowhere to store my photos. I also wanted something that doesn't require a subscription. So here we are. It was around 100 euros and I think it was worth it.
